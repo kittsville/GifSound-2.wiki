@@ -4,8 +4,8 @@ As you may notice, the format for releases is *emotion* plus *animal* where the 
 
 ##Release Summary:
 
-| \#  | Name                                              | Planned Release | Actual Release |
-|:---:|:-------------------------------------------------:|:---------------:|:--------------:|
+| \#  | Name                                             | Planned Release | Actual Release |
+|:---:|:------------------------------------------------:|:---------------:|:--------------:|
 | 1   | [[Angry Badger|Releases#1 Angry Badger]]         | N/A             | N/A            |
 | 2   | [[Baffled Cat|Releases#2 Baffled Cat]]           | N/A             | N/A            |
 | 3   | [[Curious Dog|Releases#3 Curious Dog]]           | N/A             | N/A            |
