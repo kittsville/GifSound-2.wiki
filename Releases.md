@@ -1,4 +1,4 @@
-The plan is to release weekly with minor increments in functionality. As to keep /r/gifsound users as in the loop as possible. Given uni work this may not work out as planned but I can always fall back to Valve Time is needs be. WP-Librarian, my main coding project has certainly missed or pushed back a few of its deadlines.
+The plan is to release weekly with minor increments in functionality, as to keep /r/gifsound users as in the loop as possible. Given uni work this may not work out as planned but I can always fall back to Valve Time if needs be.
 
 As you may notice, the format for releases is *emotion* plus *animal* where the first letters of each are one apart and increment with each release. Feel free to send in suggestions for unnamed releases.
 
