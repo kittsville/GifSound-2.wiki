@@ -6,12 +6,12 @@ As you may notice, the format for releases is *emotion* plus *animal* where the 
 
 | \#  | Name                                             | Planned Release | Actual Release |
 |:---:|:------------------------------------------------:|:---------------:|:--------------:|
-| 1   | [[Angry Badger|Releases#1 Angry Badger]]         | N/A             | N/A            |
-| 2   | [[Baffled Cat|Releases#2 Baffled Cat]]           | N/A             | N/A            |
-| 3   | [[Curious Dog|Releases#3 Curious Dog]]           | N/A             | N/A            |
-| 4   | [[Disapproving Emu|Releases#4 Disapproving Emu]] | N/A             | N/A            |
-| 5   | [[Envious Fox|Releases#5 Envious Fox]]           | N/A             | N/A            |
-| 6   | [[Furious Gerbil|Releases#6 Furious Gerbil]]     | N/A             | N/A            |
+| 1   | [[Angry Badger|Releases#1 angry badger]]         | N/A             | N/A            |
+| 2   | [[Baffled Cat|Releases#2 baffled cat]]           | N/A             | N/A            |
+| 3   | [[Curious Dog|Releases#3 curious dog]]           | N/A             | N/A            |
+| 4   | [[Disapproving Emu|Releases#4 disapproving emu]] | N/A             | N/A            |
+| 5   | [[Envious Fox|Releases#5 envious fox]]           | N/A             | N/A            |
+| 6   | [[Furious Gerbil|Releases#6 furious gerbil]]     | N/A             | N/A            |
 
 ##Releases (in order):
 
