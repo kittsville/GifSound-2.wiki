@@ -47,7 +47,7 @@ GPL v2 or later
 
 ### 3rd Party Software Used
 
-####SpinKit
+#### SpinKit
 
 *By Tobias Ahlin*
 

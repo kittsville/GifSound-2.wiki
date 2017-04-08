@@ -2,7 +2,7 @@ The plan is to release weekly with minor increments in functionality, as to keep
 
 As you may notice, the format for releases is *emotion* plus *animal* where the first letters of each are one apart and increment with each release. Feel free to send in suggestions for unnamed releases.
 
-##Release Summary:
+## Release Summary:
 
 | \#  | Name                                             | Planned Release | Actual Release |
 |:---:|:------------------------------------------------:|:---------------:|:--------------:|
@@ -13,28 +13,28 @@ As you may notice, the format for releases is *emotion* plus *animal* where the 
 | 5   | [[Envious Fox|Releases#5 envious fox]]           | N/A             | N/A            |
 | 6   | [[Furious Gerbil|Releases#6 furious gerbil]]     | N/A             | N/A            |
 
-##Releases (in order):
+## Releases (in order):
 
-###1. Angry Badger
-
-No known features/bug fixes.
-
-###2. Baffled Cat
+### 1. Angry Badger
 
 No known features/bug fixes.
 
-###3. Curious Dog
+### 2. Baffled Cat
 
 No known features/bug fixes.
 
-###4. Disapproving Emu
+### 3. Curious Dog
 
 No known features/bug fixes.
 
-###5. Envious Fox
+### 4. Disapproving Emu
 
 No known features/bug fixes.
 
-###6. Furious Gerbil
+### 5. Envious Fox
+
+No known features/bug fixes.
+
+### 6. Furious Gerbil
 
 No known features/bug fixes.
